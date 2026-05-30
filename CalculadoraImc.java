@@ -17,16 +17,20 @@ public class CalculadoraImc {
 
         String classificacao;
 
-        if (imc < 18.5) {
-            classificacao = "Abaixo do peso";
-        } else if (imc >= 18.5 && imc < 25.0) {
+        if (imc < 17) {
+            classificacao = "Muito abaixo do peso";
+        } else if (imc >= 17 && imc < 18.5) {
+            classificacao = "Abaixo do peso";   
+        } else if (imc >= 18.5 && imc < 25) {
             classificacao = "Peso normal";
-        } else if (imc >= 25.0 && imc < 30.0) {
-            classificacao = "Sobrepeso I";
-        } else if (imc >= 30.0 && imc < 39.9) {
-            classificacao = "Obesidade II";
+        } else if (imc >= 25 && imc < 30) {
+            classificacao = "Acima do peso";
+        } else if (imc >= 30 && imc < 35) {
+            classificacao = "Obesidade I";
+        } else if (imc >= 35 && imc < 40) {
+            classificacao = "Obesidade II (severa)";
         } else {
-            classificacao = "Obesidade Grave III";
+            classificacao = "Obesidade III (mórbida)";
         }
 
         JOptionPane.showMessageDialog(null, "Seu IMC é: " + valorFormatado + "\nClassificação: " + classificacao);
